@@ -1,3 +1,15 @@
+Links:
+
+[Engineering Best Practices, Guidance, and Standards ](https://dvagov.sharepoint.com/sites/OITEPMOVAEA/DevSecOps/SitePages/Home.aspx)
+[Digital Transformation Portal](https://dvagov.sharepoint.com/sites/oitdigitaltransformation)
+[VA Platform Documentation](https://depo-platform-documentation.scrollhelp.site/)
+[Technical Reference Model (TRM) ](https://trm.oit.va.gov/)
+[VA Enterprise Architecture Repository (VEAR)](https://vaww.vear.ea.oit.va.gov/)
+Communications:
+
+#va-cto-aes-team (Slack)
+[EA@va.gov](mailto:EA@va.gov) 
+[MS Teams](https://dvagov.sharepoint.com/:f:/r/sites/TechnicalArchitectureWeeklyCoordination/Shared%20Documents/General/Enterprise%20Design%20Patterns?csf=1&web=1&e=Wg8QTj)
 Automation Tool Interface (ATI) Design Pattern
 
 https://confluence.devops.va.gov/display/VAExternal/Automation+Tool+Interface+%28ATI%29+Design+Pattern
