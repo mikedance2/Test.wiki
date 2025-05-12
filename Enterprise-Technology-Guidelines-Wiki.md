@@ -18,8 +18,6 @@ Communications:
 
 [EA@va.gov](mailto:EA@va.gov) 
 
-[MS Teams](https://dvagov.sharepoint.com/:f:/r/sites/TechnicalArchitectureWeeklyCoordination/Shared%20Documents/General/Enterprise%20Design%20Patterns?csf=1&web=1&e=Wg8QTj)
-
 Automation Tool Interface (ATI) Design Pattern (SAMPLE)
 
 https://confluence.devops.va.gov/display/VAExternal/Automation+Tool+Interface+%28ATI%29+Design+Pattern
