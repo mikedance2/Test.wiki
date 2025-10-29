@@ -14,8 +14,6 @@ Links:
 
 Communications:
 
-#va-cto-aes-team (Slack)
-
 [EA@va.gov](mailto:EA@va.gov) 
 
 Automation Tool Interface (ATI) Design Pattern (SAMPLE)
@@ -23,7 +21,7 @@ Automation Tool Interface (ATI) Design Pattern (SAMPLE)
 https://confluence.devops.va.gov/display/VAExternal/Automation+Tool+Interface+%28ATI%29+Design+Pattern
 
 1.	Scope
-This Enterprise Technology Guideline (ETG) represents the technical architecture standard for using an Automation Tool Interface (ATI) to address reoccurring software development and testing problems. This version reflects the latest guidance based on industry best practices as of Fiscal Year (FY) 2024.  
+This Enterprise Technology Guideline (ETG) represents the technical architecture standard for using an Automation Tool Interface (ATI) to address reoccurring software development and testing problems. 
 1.	Context and Problem
 Product teams face numerous challenges finding ways to get test automation tools up and running in a repeatable way across product lines in the Product Delivery Service (PDS). There is a need to have seamless access to tools enterprise-wide that can be used in different portfolios. Product line managers need to know where they can identify and select the appropriate tools depending on the business need. This includes access to tools that are provided by other groups such as the DevSecOps Tools Suite (DOTS).
 2.	Solution 
