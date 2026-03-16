@@ -18,4 +18,4 @@ Communications:
 
 Automation Tool Interface (ATI) Design Pattern (SAMPLE)
 
-https://confluence.devops.va.gov/display/VAExternal/Automation+Tool+Interface+%28ATI%29+Design+Pattern
+https://confluence.devops.va.gov/spaces/VAExternal/pages/95763723/Automation+Tool+Interface+ATI+Guideline
