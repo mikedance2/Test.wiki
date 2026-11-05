@@ -6,8 +6,6 @@ Links:
 
 [Digital Transformation Portal](https://dvagov.sharepoint.com/sites/oitdigitaltransformation)
 
-[VA Platform Documentation](https://depo-platform-documentation.scrollhelp.site/)
-
 [Technical Reference Model (TRM) ](https://trm.oit.va.gov/)
 
 [VA Enterprise Architecture Repository (VEAR)](https://vaww.vear.ea.oit.va.gov/)
